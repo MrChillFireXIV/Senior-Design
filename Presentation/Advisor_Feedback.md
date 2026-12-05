@@ -11,7 +11,7 @@
 | Duration | About 30 minutes |
 | Attendees | Vesna Novak, Tyler Beck, Colin Hill |
 | Format | Microsoft Teams call |
-| Deck version reviewed | Our Barbell Load Cuff Blueprint deck, the earlier version of this presentation (committed as `Barbell_Load_Cuff_Blueprint_1.html`), together with the Requirements Document and Technical Specification drafts sent Oct 12. We discussed the design changes and what we would present. The current slide deck (`Week12_Presentation.pptx`) was rebuilt from that reviewed version on Nov 23–25. |
+| Deck version reviewed | Our Barbell Load Cuff Blueprint deck, the earlier version of this presentation (committed as `Presentation/Barbell_Load_Cuff_Blueprint.html`), together with the Requirements Document and Technical Specification drafts sent Oct 12. We discussed the design changes and what we would present. The current slide deck (`Week12_Presentation.pptx`) was rebuilt from that reviewed version on Nov 23–25. |
 
 ## 2. Feedback log
 
