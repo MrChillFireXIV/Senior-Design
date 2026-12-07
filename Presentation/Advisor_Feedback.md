@@ -45,21 +45,21 @@ Our advisor reviewed the Blueprint deck, the earlier version of this presentatio
 | 2 | Team and advisor | Roles, contacts | Person cards | Colin | 30 |
 | 3 | Project abstract | ~100 words, key terms | Target numbers | Colin | 60 |
 | 4 | User stories | US-01 to US-04 | Story cards | Colin | 60 |
-| 5 | How a set gets from the bar to an account | One set, left to right | Redrawn D0 | Colin | 80 |
+| 5 | How a set gets from the bar to an account | One set, left to right | Redrawn D0 | Colin | 95 |
 | 6 | Constraints | What each forced | Constraint cards | Tyler | 60 |
 | 7 | Design complete; build starting | Deliverables, SPICE, advisor | Timeline, stat | Tyler | 70 |
 | 8 | Where we stand at the end of term | M1 in progress, report Week 14, M2 moved | Status cards | Tyler | 60 |
 | 9 | Division of work: 284 planned hours | 50/50 hours, ownership | Bar chart | Tyler | 40 |
-| 10 | Expo demo, April 22 | Four steps, fallback | Numbered steps | Tyler | 100 |
-| **Total** | | | | **Colin 270 (slides 1–5), Tyler 330 (slides 6–10)** | **600 (10:00)** |
+| 10 | Expo demo, April 22 | Four steps, fallback | Numbered steps | Tyler | 85 |
+| **Total** | | | | **Colin 285 (slides 1–5), Tyler 315 (slides 6–10)** | **600 (10:00)** |
 
-Backup slides 11 (D1 data model) and 12 (D2 state machines) are in `SmartBarbellLoadCuffs_Presentation_Final.pptx` and are not timed. One hand-off, after slide 5 at 4:30; the full run sheet is in `Run_Sheet.md`.
+Backup slides 11 (D1 data model) and 12 (D2 state machines) are in `SmartBarbellLoadCuffs_Presentation_Final.pptx` and are not timed. One hand-off, after slide 5 at 4:45; the full run sheet is in `Run_Sheet.md`.
 
 ## Recording plan
 
 | Item | Plan |
 |---|---|
-| Presenters | Colin Hill (slides 1–5, 4:30), then Tyler Beck (slides 6–10, 5:30) |
+| Presenters | Colin Hill (slides 1–5, 4:45), then Tyler Beck (slides 6–10, 5:15); Colin keeps time |
 | Software | PowerPoint Record Slide Show |
 | Target length | 9:30 to 10:00 |
 | Where the link lives | Kaltura My Media, shared link |
