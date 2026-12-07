@@ -32,34 +32,34 @@ Our advisor reviewed the Blueprint deck, the earlier version of this presentatio
 
 | Item | Owner | Expected close |
 |---|---|---|
-| Set the new ring width and update NFR-08 (F-02, AQ-7) | Tyler | M2, Dec 4, 2026 |
+| Set the new ring width and update NFR-08 (F-02, AQ-7) | Tyler | M2, moved to the spring term |
 | Test recording to check both microphones | Colin | Before recording the final video |
-| Add backup slides with the full D1 and D2 after slide 10 | Tyler | Week 13, with the final deck |
+| Add backup slides with the full D1 and D2 after slide 10 | Tyler | Done Dec 6, in the final deck |
 | Record the final video and post the deck and video links to the team spreadsheet | Tyler | Week 13 |
 
 ## Slide outline, speakers and timing
 
 | Slide | Title | Content cues | Visual | Speaker | Seconds |
 |---|---|---|---|---|---|
-| 1 | Title | Purpose, goal | Barbell graphic | Tyler | 40 |
+| 1 | Title | Purpose, goal | Barbell graphic | Colin | 40 |
 | 2 | Team and advisor | Roles, contacts | Person cards | Colin | 30 |
-| 3 | Project abstract | ~100 words, key terms | Target numbers | Tyler | 60 |
+| 3 | Project abstract | ~100 words, key terms | Target numbers | Colin | 60 |
 | 4 | User stories | US-01 to US-04 | Story cards | Colin | 60 |
-| 5 | How a set gets from the bar to an account | One set, left to right | Redrawn D0 | Tyler | 80 |
-| 6 | Constraints | What each forced | Constraint cards | Colin | 60 |
+| 5 | How a set gets from the bar to an account | One set, left to right | Redrawn D0 | Colin | 80 |
+| 6 | Constraints | What each forced | Constraint cards | Tyler | 60 |
 | 7 | Design complete; build starting | Deliverables, SPICE, advisor | Timeline, stat | Tyler | 70 |
-| 8 | By the end of this term | M1, report, M2 | Dated milestones | Colin | 60 |
-| 9 | Division of work: 284 planned hours | 50/50 hours, ownership | Bar chart | Colin | 40 |
-| 10 | Expo demo, April 22 | Four steps, fallback | Numbered steps | Tyler, then Colin | 100 (50 + 50) |
-| **Total** | | | | **Tyler 300, Colin 300** | **600 (10:00)** |
+| 8 | Where we stand at the end of term | M1 in progress, report Week 14, M2 moved | Status cards | Tyler | 60 |
+| 9 | Division of work: 284 planned hours | 50/50 hours, ownership | Bar chart | Tyler | 40 |
+| 10 | Expo demo, April 22 | Four steps, fallback | Numbered steps | Tyler | 100 |
+| **Total** | | | | **Colin 270 (slides 1–5), Tyler 330 (slides 6–10)** | **600 (10:00)** |
 
-The deck has no backup slides yet. Backup slides for the full D1 data model and D2 state machines are an open item (section 4); they will not be timed.
+Backup slides 11 (D1 data model) and 12 (D2 state machines) are in `SmartBarbellLoadCuffs_Presentation_Final.pptx` and are not timed. One hand-off, after slide 5 at 4:30; the full run sheet is in `Run_Sheet.md`.
 
 ## Recording plan
 
 | Item | Plan |
 |---|---|
-| Presenters | Tyler Beck and Colin Hill, 5 minutes each |
+| Presenters | Colin Hill (slides 1–5, 4:30), then Tyler Beck (slides 6–10, 5:30) |
 | Software | PowerPoint Record Slide Show |
 | Target length | 9:30 to 10:00 |
 | Where the link lives | Kaltura My Media, shared link |
