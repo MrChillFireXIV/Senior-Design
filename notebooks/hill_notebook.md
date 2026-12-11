@@ -32,26 +32,26 @@ All entries below were reconstructed in December 2026 from the repository histor
 - **Worked on:** With Tyler, I worked on the user stories, the stakeholder map, use cases UC-01 and UC-02 and their acceptance criteria. *[To add: which parts I wrote.]*
 - **Decisions made:** We included the hidden stakeholders, especially the university data privacy officer (US-04), whose story drives the shared-bar session rules.
 - **Hours:** 9 (estimated)
-- **Blocking me:** Nothing recorded.
+- **Blocking me:** UC-01 step 9 said a set auto-accepts after 30 s, while the rest of the design used 12 s. I didn't catch it this week; it came up in Week 7 as GAP-5, which I owned, and I fixed it in the Week 9 requirements.
 
 ## Week 5 (to about Sep 30): D0 high-level design
 
 - **Worked on:** With Tyler, I worked on the D0 block and data-flow diagrams and the component responsibility table.
-- **Decisions made:** I took ownership of C4 Lifter phone app, C5 Account service and C6 Staff dashboard.
+- **Decisions made:** I took ownership of C4 Lifter phone app, C5 Account service and C6 Staff dashboard. In D0 the phone app was a browser app (X2) and sign-in could be campus or Google; both changed later, to native Android in Week 6 and to Google-only sign-in in Week 13.
 - **Hours:** 10 (estimated)
-- **Blocking me:** Nothing recorded.
+- **Blocking me:** We didn't yet know whether every member could use campus sign-in, so D0 left the identity provider open.
 
 ## Week 6 (to about Oct 7): D1 detailed design
 
 - **Worked on:** I worked on the D1 data model for the account service (Figure 1) and the technology choices for the app and the backend.
-- **Decisions made:** I chose a native Android app in Kotlin with Nordic's Android-BLE-Library for C4, and Python 3.12 with FastAPI for C5. I moved the phone app from a browser app to native Android (D2 rationale R1, gap GAP-4).
+- **Decisions made:** I chose a native Android app in Kotlin with Nordic's Android-BLE-Library for C4, and Python 3.12 with FastAPI for C5. I moved the phone app from a browser app to native Android (D2 rationale R1, gap GAP-4), because the browser version needed a Bluetooth device picker on every tap and could not meet the 5 s tap-to-session target.
 - **Hours:** 11 (estimated)
-- **Blocking me:** D1 left an open note to confirm my Kotlin/Java and Android experience for C4.
+- **Blocking me:** D1 left open notes to confirm my Kotlin/Java and Android experience for C4 and my prior web or REST experience for C5. D0's X2 box still said "browser" after the switch, which I logged as GAP-4 instead of editing D0.
 
 ## Week 7 (to about Oct 14): D2 component design and peer design review
 
 - **Worked on:** I wrote the D2 sections for my components: 2.4 C4 Lifter phone app, 2.5 C5 Account service, 2.6 C6 Staff dashboard, 2.7 G1 Authentication, 2.8 G2 Notifications and 2.10 G4 Logging and health. I co-presented our design at the Week 7 peer review.
-- **Decisions made:** I owned and applied two must-fix review items: PR-02 (event identity and matching between the two rings, with conflicting data flagged) and PR-03 (a session needs a connection to start, and every queued set keeps its session identity). I also took GAP-5 (the 30 s vs 12 s auto-accept mismatch, to fix in the Week 9 requirements) and GAP-7 (no iOS this term).
+- **Decisions made:** I owned and applied two must-fix review items: PR-02 (event identity and matching between the two rings, with conflicting data flagged) and PR-03 (a session needs a connection to start, and every queued set keeps its session identity). I also took GAP-5 (the 30 s vs 12 s auto-accept mismatch, to fix in the Week 9 requirements) and GAP-7 (no iOS this term). In the account service I added `bound_at` to the session table and an `unbound` end reason, so a session whose rings never bind is ended by the sweeper after 30 s (R7).
 - **Hours:** 12 (estimated)
 - **Blocking me:** The reviewers asked how sets behave offline and after a handover (PR-03), and how both rings' events become one reliable set (PR-02).
 
