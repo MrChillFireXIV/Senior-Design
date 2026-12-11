@@ -292,9 +292,18 @@ With my partner, we have discussed doing a capstone project based around a user 
 
 ## 9. Budget
 
-> **TO BE COMPLETED:** expenses to date (or a statement that there have been none), and the value and source of any donated or borrowed items.
+**Expenses to date: about $300.** These are the sensor and ring parts: the IMU, the strain gauges, the charging port and related components. The barbell for our instrumented Rev E bar has not been bought yet.
 
-For reference, the planned limits are about $500 for hardware and about $15 per month for hosting (CON-01). The Technical Specification estimates about $16 per ring board and about $14 per month for Render hosting.
+| Item | Status | Cost to date |
+|---|---|---|
+| Sensor and ring parts (IMU, strain gauges, charging port and related components) | Purchased | about $300 |
+| Barbell for the instrumented Rev E bar | Not yet purchased | $0 |
+| Hosting (Render web service and database, about $14/month planned) | Not yet started (M2 moved to spring) | $0 |
+| **Total** | | **about $300** |
+
+**Donated items:** none to date.
+
+The planned limits are about $500 for hardware and about $15 per month for hosting (CON-01), which leaves about $200 of the hardware budget for the barbell and remaining parts.
 
 ---
 
