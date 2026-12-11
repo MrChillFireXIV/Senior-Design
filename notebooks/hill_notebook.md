@@ -4,13 +4,14 @@
 
 **My role:** I own the phone app, server and dashboard (C4, C5, C6) and the glue components G1 Authentication, G2 Notifications and G4 Logging and health, and I am the team's test lead.
 
+All entries below were reconstructed in December 2026 from the repository history and the team's documents.
+
 ## Week 1 (to about Sep 2): Course start and team formed
 
 - **Worked on:** I formed the team with Tyler Beck and created the repository README with my professional biography and photo.
 - **Decisions made:** Tyler and I chose a capstone around making it easier for lifters to log their workouts with a physical device on the bar.
 - **Hours:** 6 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 2 (to about Sep 9): Project idea and biographies
 
@@ -18,7 +19,6 @@
 - **Decisions made:** None beyond Week 1.
 - **Hours:** 6 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 3 (to about Sep 16): Constraints essay
 
@@ -26,7 +26,6 @@
 - **Decisions made:** To control cost we use a free database and borrow bumper plates from the gym. I kept account information on the phone rather than on the cuff, with data sent over HTTPS, and chose an expiring NFC tap link so an old link cannot start another user's session.
 - **Hours:** 8 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 4 (to about Sep 23): User stories and use cases
 
@@ -34,7 +33,6 @@
 - **Decisions made:** We included the hidden stakeholders, especially the university data privacy officer (US-04), whose story drives the shared-bar session rules.
 - **Hours:** 9 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 5 (to about Sep 30): D0 high-level design
 
@@ -42,7 +40,6 @@
 - **Decisions made:** I took ownership of C4 Lifter phone app, C5 Account service and C6 Staff dashboard.
 - **Hours:** 10 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 6 (to about Oct 7): D1 detailed design
 
@@ -50,7 +47,6 @@
 - **Decisions made:** I chose a native Android app in Kotlin with Nordic's Android-BLE-Library for C4, and Python 3.12 with FastAPI for C5. I moved the phone app from a browser app to native Android (D2 rationale R1, gap GAP-4).
 - **Hours:** 11 (estimated)
 - **Blocking me:** D1 left an open note to confirm my Kotlin/Java and Android experience for C4.
-- **Entry type:** Reconstructed
 
 ## Week 7 (to about Oct 14): D2 component design and peer design review
 
@@ -58,7 +54,6 @@
 - **Decisions made:** I owned and applied two must-fix review items: PR-02 (event identity and matching between the two rings, with conflicting data flagged) and PR-03 (a session needs a connection to start, and every queued set keeps its session identity). I also took GAP-5 (the 30 s vs 12 s auto-accept mismatch, to fix in the Week 9 requirements) and GAP-7 (no iOS this term).
 - **Hours:** 12 (estimated)
 - **Blocking me:** The reviewers asked how sets behave offline and after a handover (PR-03), and how both rings' events become one reliable set (PR-02).
-- **Entry type:** Reconstructed
 
 ## Week 8 (to about Oct 21): Task list, milestones and effort plan
 
@@ -66,7 +61,6 @@
 - **Decisions made:** I became the test lead, and I agreed to take the support share of T4 and T13 early if Tyler's hardware tasks slip past a buffer.
 - **Hours:** 9 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 9 (to about Oct 28): Requirements Document, Technical Specification, advisor review
 
@@ -74,7 +68,6 @@
 - **Decisions made:** I withdrew NFR-06 (cost) and moved it to constraint CON-01, and added NFR-11 (task-based usability). I logged the design changes since D0 in the specification (native Android app, 20-byte Bluetooth packets, session `bound_at`, versioned `/v1` API) and added test case IDs TC-001 to TC-064 to the traceability matrix.
 - **Hours:** 12 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 10 (to about Nov 4): Test plan
 
@@ -82,7 +75,6 @@
 - **Decisions made:** Every Must requirement gets at least three cases, including an edge or failure case, and core flows and data integrity are tested first (M3 to M5).
 - **Hours:** 11 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 11 (to about Nov 11): Ethics statement
 
@@ -90,7 +82,6 @@
 - **Decisions made:** None recorded.
 - **Hours:** 7 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 12 (to about Nov 18): Presentation draft and advisor feedback
 
@@ -98,7 +89,6 @@
 - **Decisions made:** None recorded.
 - **Hours:** 8 (estimated)
 - **Blocking me:** Nothing recorded.
-- **Entry type:** Reconstructed
 
 ## Week 13 (to about Nov 25): Fall Design Presentation and the sign-in decision
 
@@ -106,7 +96,6 @@
 - **Decisions made:** Campus sign-in is not available to every member, so I decided lifters create accounts in the app with Google sign-in, and we store no passwords (AQ-5, CON-05).
 - **Hours:** 10 (estimated)
 - **Blocking me:** Campus sign-in was not available to every member, which the AQ-5 decision resolved.
-- **Entry type:** Reconstructed
 
 ## Week 14 (to about Dec 2): Requirements v1.1, rehearsal script, signed ethics statement
 
@@ -114,7 +103,6 @@
 - **Decisions made:** I revised CON-03 for our own instrumented Rev E bar read with 45 lb and 25 lb plates, updated the scope, glossary and AQ-1 to match, and added AQ-7 for the narrower ring after the advisor review.
 - **Hours:** 12 (estimated)
 - **Blocking me:** M2 (sign-in on the deployed server, due Dec 4) had not started, so it moved to the spring term.
-- **Entry type:** Reconstructed
 
 ## Total
 
