@@ -1,7 +1,7 @@
 # Requirements Traceability Matrix
 
 **Project:** Smart Barbell Load Cuffs · **Team:** Tyler Beck, Colin Hill · **Advisor:** Vesna Novak
-**Rebuilt:** Dec 7, 2026, for the Final Design Report, section 3
+**Rebuilt:** Dec 7, 2026, for the Final Design Report, section 3 · **Updated:** Dec 11, 2026 (NFR-01 set to ±10 kg)
 
 ## 1. Sources and versions
 
@@ -11,9 +11,9 @@ This matrix maps every active requirement ID to the components that satisfy it a
 |---|---|---|
 | [Requirements Document](Week9_Requirements_Document.pdf) | 1.1 (Dec 2, 2026) | REQ, NFR and CON IDs, text, priority, source |
 | [Technical Specification](Week9_Technical_Specification.pdf) | 1.1 (Dec 2, 2026) | Component mapping and design status (its section 6) |
-| [Test Plan](Week10_Test_Plan.pdf) | 1.1 (Dec 2, 2026) | TC-001 to TC-064 and their run status |
-| [D0](D0_High_Level_Design.pdf), [D1](D1_Detailed_Design.pdf), [D2](D2_Detailed_Design.md) | Final | Component IDs and names, figures, algorithms, edge cases |
-| [User Stories](User_Stories.md) | Week 4 | US, UC and AC IDs in the Source column |
+| [Test Plan](../testing/Week10_Test_Plan.pdf) | 1.1 (Dec 2, 2026) | TC-001 to TC-064 and their run status |
+| [D0](../design/D0_High_Level_Design.pdf), [D1](../design/D1_Detailed_Design.pdf), [D2](../design/D2_Detailed_Design.md) | Final | Component IDs and names, figures, algorithms, edge cases |
+| [User Stories](../design/User_Stories.md) | Week 4 | US, UC and AC IDs in the Source column |
 
 This matrix replaces the table in D2 section 4, which used the earlier acceptance-criterion IDs (AC-01.1 and so on). The Source column shows which acceptance criterion each REQ came from.
 
@@ -24,10 +24,10 @@ Component names are the same in D0, D1, D2, the Technical Specification and the 
 | ID | Component | Purpose | Owner | Detail |
 |---|---|---|---|---|
 | C1 | Load sensing | Converts the shear strain in the bar on its side into a digital count (strain gauges and the Rev E bridge amplifier) | Tyler | D2 §2.1 |
-| C2 | Ring firmware | Turns its ring's raw readings into timestamped weight, rep and speed events; one per ring | Tyler | D1 §3, D2 §2.2, [Fig. 2](D2_Ring_State_Machine.png) |
+| C2 | Ring firmware | Turns its ring's raw readings into timestamped weight, rep and speed events; one per ring | Tyler | D1 §3, D2 §2.2, [Fig. 2](../design/D2_Ring_State_Machine.png) |
 | C3 | NFC sign-in tag | Gives a tapping phone the bar's identity and the current session nonce; right ring only | Tyler | D2 §2.3 |
-| C4 | Lifter phone app | Builds each confirmed set for the signed-in lifter from both rings' events | Colin | D2 §2.4, [Fig. 3](D2_App_Session_State_Machine.png) |
-| C5 | Account service | Keeps the single authoritative record of sessions, sets and bar status | Colin | D1 §2 and §5, [Fig. 1](D1_Data_Model.png), D2 §2.5 |
+| C4 | Lifter phone app | Builds each confirmed set for the signed-in lifter from both rings' events | Colin | D2 §2.4, [Fig. 3](../design/D2_App_Session_State_Machine.png) |
+| C5 | Account service | Keeps the single authoritative record of sessions, sets and bar status | Colin | D1 §2 and §5, [Fig. 1](../design/D1_Data_Model.png), D2 §2.5 |
 | C6 | Staff dashboard | Shows stored sets and bar status to signed-in staff according to their role | Colin | D2 §2.6 |
 | G1 | Authentication | Google sign-in on the phone and token and role checks on every request | Colin | D2 §2.7 |
 | G2 | Notifications | Tells a lifter's phone when their session ends | Colin | D2 §2.8 |
@@ -62,7 +62,7 @@ Component names are the same in D0, D1, D2, the Technical Specification and the 
 
 | Req ID | Requirement | Priority | Source | Components | Design elements | Test cases | Status |
 |---|---|---|---|---|---|---|---|
-| **NFR-01** | Total load within ±1.0 kg of a reference scale, 20 to 200 kg (test plan uses ±10 kg; see note 1) | Must | AC-01.1 | C1, C2, G3 | Rev E amplifier with excitation reversal; A1; calibration (D2 §2.9) | TC-039, TC-040, TC-041 | Designed; tests Not Run |
+| **NFR-01** | Total load within ±10 kg of a reference scale, 20 to 200 kg (±5.0 kg per side); value set Dec 11, 2026, see note 1 | Must | AC-01.1 | C1, C2, G3 | Rev E amplifier with excitation reversal; A1; calibration (D2 §2.9) | TC-039, TC-040, TC-041 | Designed; tests Not Run |
 | **NFR-02** | Weight in 1 s, summary in 13 s, API p95 under 500 ms | Should | UC-01 steps 4 and 8, AC-01.1 | C2, C5, X4 | On-ring computing (D0 DL-5); always-on hosting (D2 R9) | TC-042, TC-043 | Designed; tests Not Run |
 | **NFR-03** | Ring sleeps at rest, under 100 µA, 14 days per charge | Should | AC-02.1, D0 DL-8, advisor review | C1, C2 | Ring Sleep state (D2 Fig. 2); C1 EN off | TC-044, TC-045 | Designed; tests Not Run |
 | **NFR-04** | No wrong-account sets; staff role checks; no passwords | Must | US-04 | C5, G1 | Partial unique index (D1 §2); arbitration (D2 §2.5); G1 (D2 §2.7) | TC-046, TC-047, TC-048 | Designed; tests Not Run |
@@ -148,7 +148,7 @@ What was changed while rebuilding, and what still needs a team decision.
 
 **Needs a team decision before the report is final**
 
-1. **NFR-01 accuracy has two values.** The Requirements Document and the Technical Specification say total load within **±1.0 kg**. Test Plan v1.1, the slide deck and the abstract use **±10 kg** (±5.0 kg per side). TC-016 still expects ±1.0 kg, and the REQ-08 imbalance threshold of 2.5 kg is smaller than the ±5.0 kg per-side tolerance. Choose one value, then update the Requirements Document, the specification matrix, TC-016 and, if needed, the REQ-08 threshold so they agree.
+1. **NFR-01 accuracy is now ±10 kg (decided Dec 11, 2026).** This matrix, the test plan v1.1, the slide deck and the abstract agree on ±10 kg total (±5.0 kg per side). Still to bring in line: the Requirements Document v1.1 and the Technical Specification v1.1 matrix still say ±1.0 kg; TC-016 expects a ±1.0 kg step; the Week 8 plan's M5 check says ±1.0 kg; the Week 3 constraints essay targets about ±2.5 lb; and the REQ-08 imbalance threshold (2.5 kg) is smaller than the ±5.0 kg per-side tolerance, so it should be raised or justified.
 2. **"Ring housing" is used like a component but is not one.** NFR-07, NFR-08, CON-03, CON-06 and CON-07 are met by the ring housing (Week 8 task T6), but D0, D1 and D2 list no housing component. Either add it to D0 and D2 (for example as C7, owner Tyler) or state that it is part of C1.
 3. **AQ-1 and AQ-7 are past their dates.** Both were due at M2 on Dec 4, 2026, and M2 has moved to the spring. Give them new dates in the Requirements Document.
 4. **Files the documents point to are not in the repository.** The Requirements Document and the specification link `Design_Diagrams/`, `Technical_Specification.md`, `Test_Plan.md`, `D0_Block_Diagram.svg`, `D0_Data_Flow.svg`, `analysis/spice/` and `test-logs/`. D1 and D2 mention `figures/`. D2 Figures 4 and 5 (`D2_Tap_To_Session_Error_Paths.png`, `D2_Data_Model.png`) are still missing. Commit them or change the references to the PDFs that are here.
