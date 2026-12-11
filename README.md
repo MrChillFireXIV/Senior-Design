@@ -262,6 +262,8 @@ The Fall Design Presentation, revised after the advisor review:
 
 ### Tyler Beck
 
+<img src="bios/tyler_beck.jpg" alt="Tyler Beck" width="160">
+
 **Email:** becktc@mail.uc.edu
 
 Hello! My name is Tyler Beck and I am a 5th year Computer Science student at the University of Cincinnati. Some projects I've worked on include a Python stock tracker, a custom ML location service model, and many others.
