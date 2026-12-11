@@ -254,7 +254,11 @@ The Fall Design Presentation, revised after the advisor review:
 
 ### Colin Hill
 
-> **TO BE COMPLETED by Colin Hill:** self-assessment essay.
+This semester I moved from writing features inside an existing codebase, as I did on co-op, to designing a system from nothing and owning its software side end to end. As test lead I learned to write requirements that can actually be tested: every Must requirement in our plan has at least three test cases, including an edge or failure case, and writing those cases often exposed gaps in the design itself. I also learned to treat outside review as input rather than criticism; the two peer-review items I owned changed my designs for the better.
+
+The decision I am proudest of is how the app keeps sets with the right lifter. After the peer review I defined how both rings' events are matched into one set by the right ring's set number instead of arrival order, required a network connection to start a session, and made every queued set carry its session ID (PR-02 and PR-03). Together with the server allowing only one open session per bar, this protects our privacy story: a set recorded offline or uploaded hours later still lands in the right account. The decision I would make differently is my schedule. I planned the server data model and Google sign-in (T7 and T9) for the end of the fall, made only minimal progress on T7, and T9 has not started, so M2 slipped to the spring. I should have started the server work earlier, in parallel with the documents.
+
+The least certain part of our design is weighing accuracy. Our goal is total load within ±10 kg, but there is no bench measurement yet showing that strain gauges bonded to our bar hold that across bar roll, tilt, plate type and warm-up; the SPICE result is only a simulation. The plan is to finish the M1 bench test first (a 20 kg plate within ±2 kg over 10 cycles), then run the weighing test cases TC-039 to TC-041 at the M5 prototype on March 6. On my side, the 5-second tap-to-session target is also unproven until the app exists, and I will measure it at M4.
 
 ---
 
