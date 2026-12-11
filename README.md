@@ -347,7 +347,16 @@ The planned limits are about $500 for hardware and about $15 per month for hosti
 
 ### Evidence of effort (45 hours per member)
 
-> **TO BE COMPLETED:** hours per member, cross-checked against the notebooks and commit history.
+| Member | Hours, Weeks 1 to 14 | Meets 45 h | Notebook |
+|---|---|---|---|
+| Colin Hill | 131 (estimated) | Yes | [hill_notebook.md](notebooks/hill_notebook.md) |
+| Tyler Beck | *To be completed from his notebook* | — | [beck_notebook.md](notebooks/beck_notebook.md) |
 
-- [Tyler Beck's design notebook](notebooks/beck_notebook.md)
-- [Colin Hill's design notebook](notebooks/hill_notebook.md)
+Each member's hours come from their design notebook, which was reconstructed in December 2026 from the repository history and the team's dated documents. The work behind those hours can be cross-checked against the records below.
+
+| Member | Work on record |
+|---|---|
+| Colin Hill | Author of Requirements Document v0.2 and v1.1 and Technical Specification v0.2 and v0.3 (change logs); test lead and author of the C4, C5, C6, G1, G2 and G4 test cases ([Test Plan](docs/testing/Week10_Test_Plan.pdf)); owner of D2 sections 2.4 to 2.8 and 2.10 ([D2](docs/design/D2_Detailed_Design.md)); owner of peer-review items PR-02 and PR-03; constraints essay; Google sign-in decision AQ-5 (Nov 23); rehearsal script (Dec 2); advisor review (Oct 22) |
+| Tyler Beck | Author of Requirements Document v0.1, v0.3 and v1.0 and Technical Specification v0.1, v1.0 and v1.1 (change logs); documentation lead and Week 11 ethics statement; owner of D2 sections 2.1 to 2.3 and 2.9; Rev E amplifier design and SPICE analysis; owner of peer-review items PR-01, PR-04 and PR-05; presentation decks; advisor review (Oct 22) |
+
+Meeting records: [Peer_Review_Notes.md](docs/design/Peer_Review_Notes.md) (Week 7) and [Advisor_Feedback.md](Presentation/Advisor_Feedback.md) (Oct 22, 2026). Commit history: https://github.com/MrChillFireXIV/Senior-Design/commits/main
