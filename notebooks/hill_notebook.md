@@ -29,7 +29,7 @@ All entries below were reconstructed in December 2026 from the repository histor
 
 ## Week 4 (to about Sep 23): User stories and use cases
 
-- **Worked on:** With Tyler, I worked on the user stories, the stakeholder map, use cases UC-01 and UC-02 and their acceptance criteria. *[To add: which parts I wrote.]*
+- **Worked on:** With Tyler, I worked on the user stories, the stakeholder map, use cases UC-01 and UC-02 and their acceptance criteria.
 - **Decisions made:** We included the hidden stakeholders, especially the university data privacy officer (US-04), whose story drives the shared-bar session rules.
 - **Hours:** 9 (estimated)
 - **Blocking me:** UC-01 step 9 said a set auto-accepts after 30 s, while the rest of the design used 12 s. I didn't catch it this week; it came up in Week 7 as GAP-5, which I owned, and I fixed it in the Week 9 requirements.
@@ -85,14 +85,14 @@ All entries below were reconstructed in December 2026 from the repository histor
 
 ## Week 12 (to about Nov 18): Presentation draft and advisor feedback
 
-- **Worked on:** Tyler and I prepared the Week 12 presentation draft and the advisor feedback record. *[To add: my part.]* My task T7 (C5 data model and deployment) was scheduled for Nov 11 to 20. *[To add: T7 progress.]*
+- **Worked on:** Tyler and I prepared the Week 12 presentation draft and the advisor feedback record. My task T7 (C5 data model and deployment) was scheduled for Nov 11 to 20; I made minimal progress on it.
 - **Decisions made:** None recorded.
 - **Hours:** 8 (estimated)
 - **Blocking me:** Nothing recorded.
 
 ## Week 13 (to about Nov 25): Fall Design Presentation and the sign-in decision
 
-- **Worked on:** I resolved open question AQ-5 on Nov 23. Tyler and I rebuilt the presentation deck Nov 23 to 25. *[To add: my part.]* My task T9 (G1 Authentication) was scheduled to start Nov 23. *[To add: T9 progress.]*
+- **Worked on:** I resolved open question AQ-5 on Nov 23. Tyler and I rebuilt the presentation deck Nov 23 to 25, and I added the D1 and D2 designs to the slide deck. My task T9 (G1 Authentication) was scheduled to start Nov 23 but has not started.
 - **Decisions made:** Campus sign-in is not available to every member, so I decided lifters create accounts in the app with Google sign-in, and we store no passwords (AQ-5, CON-05).
 - **Hours:** 10 (estimated)
 - **Blocking me:** Campus sign-in was not available to every member, which the AQ-5 decision resolved.
