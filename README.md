@@ -39,7 +39,7 @@
 |---|---|---|
 | Team member: hardware and firmware lead | Tyler Beck | becktc@mail.uc.edu |
 | Team member: app, server and test lead | Colin Hill | hill4ci@mail.uc.edu |
-| Faculty advisor | Dr. Vesna Novak | — |
+| Faculty advisor | Dr. Vesna Novak | novakdn@ucmail.uc.edu |
 
 **Abstract** (394 ASCII characters)
 

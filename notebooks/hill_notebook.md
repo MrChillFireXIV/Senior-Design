@@ -108,8 +108,6 @@ All entries below were reconstructed in December 2026 from the repository histor
 
 **Total hours, Weeks 1 to 14:** 131 (estimated)
 
-I did not keep a time log this semester. Each week's hours are my estimate from memory, between about 6 and 12 hours a week, weighted by what I produced that week.
-
 ## Summary
 
 This semester I owned the software side of the Smart Barbell Load Cuffs: the lifter phone app (C4), the account service (C5), the staff dashboard (C6) and the authentication, notification and logging components, and I was the team's test lead. My main contributions were the D2 designs for those components, the two peer-review fixes that define how both rings' events become one set and how sessions behave offline (PR-02, PR-03), the requirements and specification revisions in Weeks 9 and 14, the 64-case test plan, and the Google sign-in decision (AQ-5). The server and sign-in milestone (M2) moved to the spring, so my first build work, the C5 data model, deployment and G1 authentication, starts the CS 5002 term.
